@@ -59,6 +59,6 @@ Follow the on-screen options to generate networks, view histories, copy credenti
 
 ---
 
-## 📜 License
-
-Apache License 2.0. Feel free to use and modify it!
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
